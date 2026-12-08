@@ -1,0 +1,38 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+database/.prflow_secret.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# SQLite databases & journals
+database/*.db
+database/*.db-shm
+database/*.db-wal
+database/*.sqlite*
+
+# Logs & cloned repositories
+logs/*.log
+tmp_repos/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
